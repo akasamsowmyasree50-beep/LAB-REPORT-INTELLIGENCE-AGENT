@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Lab Report Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <h2>Select Language</h2>
+
+    <div class="language-buttons">
+        <button>English</button>
+        <button>Hindi</button>
+        <button>French</button>
+        <button>Spanish</button>
+        <button>German</button>
+        <button>Telugu</button>
+    </div>
+
+    <div class="upload-section">
+        <h2>Upload Lab Report PDF</h2>
+
+        <div class="upload-box">
+            <input type="file" id="pdfUpload" accept="application/pdf">
+            <p id="fileName"></p>
+        </div>
+
+        <button class="analyze-btn">Analyze Report</button>
+    </div>
+
+    <div class="advice-section">
+        <h2>Health Advice</h2>
+
+        <button>High Cholesterol</button>
+        <button>High BP</button>
+
+        <div id="adviceBox"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
