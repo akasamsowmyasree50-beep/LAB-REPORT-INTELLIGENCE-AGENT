@@ -12,26 +12,18 @@ This project is a web-based application that simplifies medical lab reports. It 
 Tools and languages Used : 
 
 HTML, CSS, JavaScript (Frontend)
-
 Python and Flask (Backend)
-
 pdfplumber (PDF text extraction)
-
 GitHub for version control
 
 
 How the Website Works : 
 
 The website starts with a login or signup page where the user securely accesses the system. After logging in, the user is redirected to the main dashboard.
-
 On the dashboard, the user first selects their preferred language. Once selected, the interface updates dynamically so that headings, buttons, and instructions appear in the chosen language.
-
 Next, the user uploads their lab report in PDF format. The file is sent to the backend server, where the system extracts medical test names and patient values from the document.
-
 The extracted values are then compared with predefined medical benchmark ranges stored in the system. Based on this comparison, each test result is classified as Low, Normal, or High.
-
 After classification, the system generates a simple summary explaining the overall health status. If any abnormal condition is detected, a health advice button appears. When clicked, the system displays Do’s and Don’ts such as recommended exercises, diet suggestions, and lifestyle improvements.
-
 This process helps users clearly understand their medical reports in a simple and accessible way.
 
 Conclusion : 
